@@ -1,0 +1,22 @@
+.toolbar,
+.project-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+  margin-left: 20px;
+}
+.toolbar li {
+  cursor: pointer;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  color: var(--text);
+  background: var(--bg);
+}
+
+.toolbar li.active {
+  color: black;
+  background-color: white;
+}
